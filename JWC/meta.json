@@ -1,53 +1,53 @@
 {
-  "last_updated": "11/13/2026 09:03 PM",
-  "record_count": 7119,
+  "last_updated": "11/21/2026 08:33 AM",
+  "record_count": 7213,
   "source_collection": "clean_backup_jwc",
   "schema_version": "1.0",
   "latest": {
-    "time_collected": "2026-11-13T21:31:01",
-    "weekday": "Friday",
-    "total_population": 125,
-    "total_percentage": 28,
+    "time_collected": "2026-11-21T09:01:21",
+    "weekday": "Saturday",
+    "total_population": 82,
+    "total_percentage": 22,
     "zones": [
       {
         "place_name": "Collins Court",
-        "population": 27,
-        "percentage": 1
+        "population": 0,
+        "percentage": 0
       },
       {
         "place_name": "Pardee Gym",
-        "population": 20,
-        "percentage": 40
+        "population": 23,
+        "percentage": 46
       },
       {
         "place_name": "Cardio Zone",
-        "population": 15,
-        "percentage": 25
+        "population": 12,
+        "percentage": 20
       },
       {
         "place_name": "Free Weight Zone",
-        "population": 14,
-        "percentage": 22
+        "population": 11,
+        "percentage": 17
       },
       {
         "place_name": "Functional Training Zone",
-        "population": 7,
-        "percentage": 18
+        "population": 6,
+        "percentage": 15
       },
       {
         "place_name": "Advanced Circuit Zone",
-        "population": 16,
-        "percentage": 36
+        "population": 10,
+        "percentage": 22
       },
       {
         "place_name": "Novice Circuit Zone",
-        "population": 11,
-        "percentage": 55
+        "population": 6,
+        "percentage": 30
       },
       {
         "place_name": "The Pit",
-        "population": 15,
-        "percentage": 30
+        "population": 14,
+        "percentage": 28
       }
     ]
   }
