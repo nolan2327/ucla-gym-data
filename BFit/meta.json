@@ -1,38 +1,38 @@
 {
-  "last_updated": "12/05/2026 10:05 AM",
-  "record_count": 5974,
+  "last_updated": "12/11/2026 01:20 PM",
+  "record_count": 6053,
   "source_collection": "clean_backup_bfit",
   "schema_version": "1.0",
   "latest": {
-    "time_collected": "2026-12-05T10:31:17",
-    "weekday": "Saturday",
-    "total_population": 58,
-    "total_percentage": 19,
+    "time_collected": "2026-12-11T13:31:01",
+    "weekday": "Friday",
+    "total_population": 28,
+    "total_percentage": 9,
     "zones": [
       {
         "place_name": "Cardio Zones 1&2",
-        "population": 18,
-        "percentage": 18
+        "population": 3,
+        "percentage": 3
       },
       {
         "place_name": "Flexibility Zones",
-        "population": 4,
-        "percentage": 13
+        "population": 1,
+        "percentage": 3
       },
       {
         "place_name": "Free Weight & Squat Zones",
-        "population": 12,
-        "percentage": 15
+        "population": 10,
+        "percentage": 13
       },
       {
         "place_name": "Cable, Synergy Zones",
-        "population": 9,
-        "percentage": 18
+        "population": 4,
+        "percentage": 8
       },
       {
         "place_name": "Selectorized Zone",
-        "population": 15,
-        "percentage": 30
+        "population": 10,
+        "percentage": 20
       }
     ]
   }
