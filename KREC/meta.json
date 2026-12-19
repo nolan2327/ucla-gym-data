@@ -1,18 +1,18 @@
 {
-  "last_updated": "12/12/2026 11:00 AM",
-  "record_count": 4712,
+  "last_updated": "12/13/2026 02:09 PM",
+  "record_count": 4716,
   "source_collection": "clean_backup_krec",
   "schema_version": "1.0",
   "latest": {
-    "time_collected": "2026-12-12T11:31:20",
-    "weekday": "Saturday",
-    "total_population": 30,
-    "total_percentage": 13,
+    "time_collected": "2026-12-13T14:31:23",
+    "weekday": "Sunday",
+    "total_population": 19,
+    "total_percentage": 6,
     "zones": [
       {
         "place_name": "Cardio Zone",
-        "population": 9,
-        "percentage": 12
+        "population": 10,
+        "percentage": 13
       },
       {
         "place_name": "Free Weight Zone",
@@ -21,18 +21,18 @@
       },
       {
         "place_name": "Studio",
-        "population": 5,
-        "percentage": 20
+        "population": 1,
+        "percentage": 4
       },
       {
         "place_name": "Courtyard",
-        "population": 7,
-        "percentage": 7
+        "population": 2,
+        "percentage": 2
       },
       {
         "place_name": "Community Center",
-        "population": 4,
-        "percentage": 20
+        "population": 1,
+        "percentage": 5
       }
     ]
   }
